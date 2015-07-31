@@ -1,4 +1,4 @@
-Welcome to the ddtflower wiki!
+'Welcome to the ddtflower wiki!
 
 クラス名:dialogEx
 概要　　:URLからダイアログのHTMLファイルを取得して表示する。
@@ -127,3 +127,4 @@ dialog/testdialog.html
 		});
 	</script>
 </div>
+'
